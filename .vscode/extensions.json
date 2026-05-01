@@ -1,0 +1,15 @@
+{
+  "recommendations": [
+    "Vue.volar",
+    "vitest.explorer",
+    "dbaeumer.vscode-eslint",
+    "EditorConfig.EditorConfig",
+    "oxc.oxc-vscode",
+    "christian-kohler.path-intellisense",
+    "csstools.postcss",
+    "tailwind-labs.tailwindcss",
+    "typescript-emmet.ts-emmet",
+    "WallabyJs.quokka-vscode",
+    "sire.emmet-vue"
+  ]
+}
