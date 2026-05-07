@@ -1,9 +1,14 @@
 <script setup lang="ts">
-import TheWelcome from '../components/TheWelcome.vue'
+import HeroSection from '@/components/HeroSection.vue';
+import ProgramsOverviewSection from '@/components/ProgramsOverviewSection.vue';
+import QuickInfoSection from '@/components/QuickInfoSection.vue';
+
 </script>
 
 <template>
-  <main>
-    <TheWelcome />
+  <main id="home">
+    <HeroSection />
+    <QuickInfoSection />
+    <ProgramsOverviewSection />
   </main>
 </template>

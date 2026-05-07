@@ -1,3 +1,4 @@
+// Simple example Pinia store used as a demo. Replace or expand with real app stores.
 import { ref, computed } from 'vue'
 import { defineStore } from 'pinia'
 

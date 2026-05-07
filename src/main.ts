@@ -1,3 +1,8 @@
+/*
+ main.ts - App bootstrap
+ - Registers Pinia and Vue Router
+ - Mounts the application to `#app`
+*/
 import './assets/main.css'
 
 import { createApp } from 'vue'

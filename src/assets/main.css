@@ -1,36 +1,86 @@
-@import './base.css';
-@import "tailwindcss";
+/*
+  src/assets/main.css
+  - Project-wide CSS variables and keyframes used alongside Tailwind.
+  - Declare colors, fonts and animation helpers here so components can
+    reference them consistently (e.g. --color-primary, --font-sans).
+  - Keep Tailwind import at the top so utility classes work as expected.
+*/
+@import 'tailwindcss';
 
-#app {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  font-weight: normal;
+@theme {
+  --color-primary: #1e3a5f;
+  --color-secondary: #2c5282;
+  --color-accent: #d97706;
+  --color-accent-dark: #b45309;
+  --color-cream: #fef3c7;
+  --color-gold: #fbbf24;
+  --color-wheat: #f5deb3;
+  --color-slate: #1e293b;
+  --color-muted: #64748b;
+  --color-lightgray: #e2e8f0;
+  --color-offwhite: #f1f5f9;
+
+  --font-sans: Segoe UI, Tahoma, Geneva, Verdana, sans-serif;
+
+  --animate-fade-in-up: fadeInUp 0.6s forwards;
+  --animate-bounce-in: bounceIn 2s infinite;
+  --animate-scroll-down: scrollDown 2s infinite;
 }
 
-a,
-.green {
-  text-decoration: none;
-  color: hsla(160, 100%, 37%, 1);
-  transition: 0.4s;
-  padding: 3px;
-}
-
-@media (hover: hover) {
-  a:hover {
-    background-color: hsla(160, 100%, 37%, 0.2);
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-@media (min-width: 1024px) {
-  body {
-    display: flex;
-    place-items: center;
+@keyframes bounceIn {
+  0%,
+  100% {
+    transform: scale(1);
   }
+  50% {
+    transform: scale(1.2);
+  }
+}
 
-  #app {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    padding: 0 2rem;
+@keyframes scrollDown {
+  0% {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
   }
+  100% {
+    opacity: 0;
+    transform: translateX(-50%) translateY(8px);
+  }
+}
+
+body {
+  @apply bg-lightgray;
+}
+
+/* Animation delay utilities */
+.delay-100 {
+  animation-delay: 0.1s;
+}
+
+.delay-200 {
+  animation-delay: 0.2s;
+}
+
+.delay-300 {
+  animation-delay: 0.3s;
+}
+
+.delay-400 {
+  animation-delay: 0.4s;
+}
+
+/* Additional animations */
+.animate-bounce-slow {
+  animation: bounceIn 2s infinite;
 }
